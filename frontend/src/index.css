@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-primary text-text-dark min-h-screen font-sans;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 rounded-2xl shadow-xl;
+  }
+  
+  .btn-primary {
+    @apply bg-secondary text-[#5a4a8a] font-semibold py-2 px-4 rounded-xl transition-all hover:bg-[#cbb2f5] hover:-translate-y-0.5 active:translate-y-0 shadow-sm;
+  }
+
+  .sidebar-link {
+    @apply flex items-center space-x-3 text-[#5a4a8a] font-medium p-3 rounded-xl transition-all hover:bg-primary/50;
+  }
+
+  .sidebar-link.active {
+    @apply bg-primary shadow-sm;
+  }
+}

@@ -1,0 +1,98 @@
+:root {
+    --primary-color: #BFE7FF;    /* Baby Blue (60%) */
+    --secondary-color: #DCC6FF;  /* Soft Lavender (30%) */
+    --accent-color: #F5E6CC;     /* Beige (10%) */
+    --text-dark: #2c3e50;
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.2);
+}
+
+body {
+    background-color: var(--primary-color);
+    color: var(--text-dark);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+}
+
+.btn-primary {
+    background-color: var(--secondary-color);
+    border: none;
+    color: #5a4a8a;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #cbb2f5;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.btn-accent {
+    background-color: var(--accent-color);
+    border: none;
+    color: #8a7a5a;
+    font-weight: 600;
+    border-radius: 10px;
+}
+
+.sidebar {
+    background-color: var(--secondary-color);
+    border-radius: 0 30px 30px 0;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.nav-link {
+    color: #5a4a8a !important;
+    font-weight: 500;
+    border-radius: 12px;
+    margin-bottom: 5px;
+    padding: 12px 20px;
+    transition: all 0.2s;
+}
+
+.nav-link:hover, .nav-link.active {
+    background-color: var(--primary-color);
+    transform: translateX(5px);
+}
+
+.stat-card {
+    transition: all 0.3s ease;
+    border-radius: 15px;
+}
+
+.stat-card:hover {
+    transform: scale(1.05);
+}
+
+.badge-ringan { background-color: #d1fae5; color: #065f46; }
+.badge-sedang { background-color: #fef3c7; color: #92400e; }
+.badge-berat { background-color: #fee2e2; color: #991b1b; }
+
+.table {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.form-control {
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    padding: 12px;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.25rem rgba(191, 231, 255, 0.5);
+    border-color: var(--primary-color);
+}
